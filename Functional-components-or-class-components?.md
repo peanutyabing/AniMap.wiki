@@ -41,7 +41,7 @@ class App extends React.Component {
     return (
       <>
         <div>Some exciting content</div>
-        <LoginModal />
+        <LoginModal show={logInModalShow} />
       </>
     );
   }
@@ -76,7 +76,7 @@ function App() {
   return (
           <>
              <div>Some exciting content</div>
-             <LoginModal />
+             <LoginModal show={logInModalShow} />
           </>
   )
 }
