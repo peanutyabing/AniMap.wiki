@@ -16,7 +16,7 @@ class App extends React.Component {
   constructor(props) {
     super(props);
     this.state = {
-      user: "",
+      user: null,
       logInModalShow: false,
     };
   }
@@ -32,7 +32,7 @@ class App extends React.Component {
       if (currentUser) {
         this.setState({ user: currentUser });
       } else {
-        this.setState({ user: { email: null } });
+        this.setState({ user: null });
       }
     });
   }
@@ -53,7 +53,7 @@ The `componentDidMount()` method turns out quite long, as it tries to do two sep
 A functional component would address the concerns more succinctly:
 ```Javascript
 function App() {
-  const [user, setUser] = useState({});
+  const [user, setUser] = useState(null);
   const [logInModalShow, setLogInModalShow] = useState(false);
   // concern #1
   useEffect(() => {
@@ -68,7 +68,7 @@ function App() {
       if (user) {
         setUser(user);
       } else {
-        setUser({ email: null });
+        setUser(null);
       }
     });
   }, []);
