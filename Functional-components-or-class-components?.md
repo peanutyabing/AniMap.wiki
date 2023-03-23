@@ -48,7 +48,7 @@ class App extends React.Component {
 }
 ```
 
-The `componentDidMount()` method turns out quite long, as it tries to do two separate things. Further, notice that concern #1 has not been fully addressed - if a user logs out, then logs back in, depending on what is rendered, the change in user state may not trigger a re-rendering of the component, and hence, `componentDidMount()` will not be called, and the logInModalShow state will not be updated again. Hence, I will need to additionally address concern #1 with `componentDidUpdate()`, to update the logInModalShow state when the user state changes.
+The `componentDidMount()` method turns out quite long, as it tries to do two separate things. Further, notice that concern #1 has not been fully addressed - if a user logs out, then logs back in, depending on what is rendered, the change in user state may not trigger a re-rendering of the component. As `componentDidMount()` is only called once when the component is first mounted, I will need to additionally address concern #1 with `componentDidUpdate()`, to update the logInModalShow state when the user state changes.
 
 A functional component would address the concerns more succinctly:
 ```Javascript
