@@ -1,1 +1,1 @@
-Welcome to the AniMap wiki!
+Welcome to the AniMap wiki! This is where I document lessons learned and reflections about processes and tools.
