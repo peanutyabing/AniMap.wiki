@@ -86,7 +86,7 @@ There are two advantages: not only was I able to separate concern #1 and concern
 ### Using hooks to our advantage
 When Hooks were introduced in React 16.8, they enabled developers to add state and access lifecycle features to functional components without using classes. Since then, many third party libraries use hooks to provide additional functionalities with minimal boilerplate code. For example, [React Router](https://reactrouter.com/en/main) provides nearly 30 hooks to handle the router state while keeping the code easy-to-read, resulting in smaller and more maintainable components. 
 
-### Summary: should all class components be re-written?
+### TLDR: should all class components be re-written?
 React's official position is that [it would not be necessary to re-write all class components into functional components](https://legacy.reactjs.org/docs/hooks-intro.html#gradual-adoption-strategy). Class components will continue to be supported, and can be used in the same application as functional components. Hence, if the class components that are working well, there is no need to rush to re-write them. Re-writing from class to functional components can take time. From my experience, functional components work better with smaller, reusable parts. Hence, during the re-write, substantial refactoring may be needed to split up bigger components.
 
-However, if you are creating new components, it would be a good idea to use functional components with hooks from the get-go, for the benefits discussed in this post.
+However, if you are creating new components, it would be a good idea to use functional components with hooks from the get-go, to take advantage of its simpler syntax, better readability and reusability, and access to a wide range of hook-based third party libraries.
